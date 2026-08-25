@@ -1,3 +1,5 @@
+
+
 TwitterDroid
 ============
 
@@ -20,7 +22,7 @@ Follow the URL for complete installation instructions,
 
 You'll need to register an application with Twitter at http://twitter.com/apps 
 in order obtain a consumer key and a consumer secret. Make sure to select
-'Browser' for your application type (use any callback URL; we will be
+'Browser' for your application type (use OauthTwitter://twitter; we will be
 supplying our own). Paste the credentials into AuthConstants.java.
 
 ## Credits
